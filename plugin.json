@@ -1,0 +1,36 @@
+{
+  "id": "neodex.themeneige",
+  "name": "Thème Neige",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "icon": "icon.png",
+  "neobase": ">=4.1.0",
+  "neodex": ">=3.3.9",
+  "type": "theme",
+  "compatibility": [
+    "windows",
+    "linux",
+    "android"
+  ],
+  "mobile": true,
+  "system": false,
+  "dependencies": {},
+  "sdk": "2.1.0",
+  "permissions": [],
+  "description": "Un soir d’hiver bien au chaud : la neige tombe doucement, et elle s’entasse sur les panneaux et les barres. Un thème de couleurs et de cadres pour NeoDex.",
+  "category": "Thèmes",
+  "themes": [
+    {
+      "id": "neige",
+      "name": "Neige",
+      "style": "neige",
+      "hue": 215,
+      "sat": 35,
+      "accent": "#ffffff",
+      "light": "#cfe8ff",
+      "third": "#ff6b6b",
+      "lift": 2.6,
+      "about": "Un soir d’hiver bien au chaud : la neige tombe doucement, et elle s’entasse sur les panneaux et les barres."
+    }
+  ]
+}
