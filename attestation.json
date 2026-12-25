@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themeneige",
   "repo": "NDesumeur/neodex-plugin-theme-neige",
-  "version": "1.0.0",
-  "sha256": "2999197a6736fd8da8615aec78fc6da2aa556cb660211b3ad82eb71589c9cdf9",
-  "approvedAt": "2026-11-22T19:05:25.635Z",
+  "version": "1.1.0",
+  "sha256": "9c44de4ffded720cae10d825853b53df2f48958bc9f57104a24c4bf44eec0ab8",
+  "approvedAt": "2026-12-25T02:28:41.798Z",
   "neobase": ">=4.1.0",
-  "signature": "XId+40pGjUrLhmMzGH7to0o+qasD1+GmpGNkFWPLpEL/Vesb7zZGr9zDq1BZxQV4fQyI7f506RJZYSuSlZOKBg=="
+  "signature": "kG2bXQ4x1sLfMiR9n3OTEqnS41ASQ7ezcxICr4HGnZR6uoMYeXTRffItnws6bAMEoD/pgfmFMxv0anEbtnCiBw=="
 }
