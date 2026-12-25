@@ -1,7 +1,7 @@
 {
   "id": "neodex.themeneige",
   "name": "Thème Neige",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#cfe8ff",
       "third": "#ff6b6b",
       "lift": 2.6,
-      "about": "Un soir d’hiver bien au chaud : la neige tombe doucement, et elle s’entasse sur les panneaux et les barres."
+      "about": "Un soir d’hiver bien au chaud : la neige tombe doucement, et elle s’entasse sur les panneaux et les barres.",
+      "css": "neige.css",
+      "taskbar": "neige-barre.css"
     }
   ]
 }
